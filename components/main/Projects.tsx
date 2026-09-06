@@ -25,7 +25,7 @@ const Projects = () => {
           github="https://github.com/HarshLogic/FinFlow-Personal-Finance"
         />
         <ProjectCard
-          src="/public/Bankify.png.png"
+          src="/Bankify.png"
           title="Bankify"
           description="Secure full-stack banking platform featuring double-entry ledger accounting, atomic MongoDB transactions, idempotent transfers, and immersive 3D UI."
           link="https://bankify-banking-dashboard.vercel.app/"
