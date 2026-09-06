@@ -20,7 +20,7 @@ const Projects = () => {
           src="/FinFlow.png"
           title="FinFlow"
           description="Full-stack MERN application for tracking expenses, managing investments, and projecting future wealth."
-          link="https://fin-flow-personal-finance.vercel.app/"
+          link="https://finflowpr.vercel.app/"
           key="1"
           github="https://github.com/HarshLogic/FinFlow-Personal-Finance"
         />
@@ -48,14 +48,14 @@ const Projects = () => {
           key="4"
           github="https://github.com/HarshLogic/Netflix-Movies-Suggestion-"
         />
-        <ProjectCard
+        {/* <ProjectCard
           src="/cryptotracker.png"
           title="Stock Mark"
           description="Predict the monthly closing price of Yes Bank stock using Regression Model."
           link=""
           key="5"
           github="https://github.com/HarshLogic/STOCK_MARK"
-        />
+        /> */}
         <ProjectCard
           src="/C2_Beaconing.png"
           title="C2 Beaconing Detection & Blast Radius Analysis"
