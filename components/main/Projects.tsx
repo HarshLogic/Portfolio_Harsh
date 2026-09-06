@@ -27,8 +27,8 @@ const Projects = () => {
         <ProjectCard
           src="/storify.png"
           title="Bankify"
-          description="A production-grade double-entry ledger system with atomic transfers, real-time balance derivation, and an immutable audit trail — built on Node.js, Express, MongoDB, and React."
-          link=""
+          description="Secure full-stack banking platform featuring double-entry ledger accounting, atomic MongoDB transactions, idempotent transfers, and immersive 3D UI."
+          link="https://bankify-banking-dashboard.vercel.app/"
           key="2"
           github="https://github.com/HarshLogic/Bankify-Banking-Dashboard"
         />
