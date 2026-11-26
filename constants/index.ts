@@ -300,6 +300,49 @@ export interface ExperienceItem {
 
 export const experienceData: ExperienceItem[] = [
   {
+  role: "Full Stack Software Engineer (Freelance)",
+  company: "NexWorld",
+  period: "[Joining Month] 2026 - Present",
+  summary: "Freelance · Remote",
+  highlights: [
+    "Independently designed, developed, and deployed 3 production business applications across the travel, insurance, and luxury fragrance industries.",
+
+    "Built NexWorld Travel, a full-stack travel and insurance platform using Next.js, Node.js, Express.js, and MongoDB, integrating authentication, destination management, booking inquiries, and automated email services.",
+
+    "Engineered a custom ERP, POS, and Inventory Management System to streamline stock management, sales, purchase orders, customer records, supplier management, and business operations.",
+
+    "Developed RESTful APIs and relational database architecture using PostgreSQL and Prisma ORM, implementing role-based access control, authentication, and data validation.",
+
+    "Designed and developed Nexence, a luxury fragrance brand website featuring interactive animations, responsive layouts, and modern user experiences.",
+
+    "Managed end-to-end cloud deployment of 3 business applications using Railway and Vercel, including custom domain integration, DNS configuration, environment management, and production troubleshooting.",
+
+    "Optimized application architecture, database operations, resource utilization, and hosting infrastructure to improve performance, reliability, and operational cost efficiency.",
+
+    "Took ownership of the complete software development lifecycle (SDLC), from client requirement gathering and system design to implementation, testing, deployment, and ongoing production maintenance.",
+
+    "Collaborated directly with business stakeholders to translate real-world business requirements into scalable and maintainable software solutions."
+  ],
+  // technologies: [
+  //   "JavaScript",
+  //   "TypeScript",
+  //   "React.js",
+  //   "Next.js",
+  //   "Node.js",
+  //   "Express.js",
+  //   "MongoDB",
+  //   "PostgreSQL",
+  //   "Prisma ORM",
+  //   "Tailwind CSS",
+  //   "REST APIs",
+  //   "System Design",
+  //   "Railway",
+  //   "Vercel",
+  //   "Git",
+  //   "GitHub"
+  // ]
+},
+  {
   role: "AI & Data Science Intern",
   company: "XYlofy AI",
   period: "Jun 2026 - Jul 2026",
